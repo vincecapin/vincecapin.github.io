@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience | Vince Capin</title>
+    <meta name="description" content="Vince Capin’s experience at Synacy and Sultan Kudarat State University, from Java and Spring Boot migrations to REST APIs and database design.">
+    <meta name="theme-color" content="#0a0a0c">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('vc-theme');
+                if (saved === 'light' || saved === 'dark') {
+                    document.documentElement.dataset.theme = saved;
+                }
+            } catch (e) {}
+            document.documentElement.classList.add('js');
+        })();
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <nav class="nav-pill" aria-label="Primary">
+            <div class="nav-links">
+                <a class="nav-link" href="index.html" title="Home">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10.5 9-7.5 9 7.5"/><path d="M5.5 9.5V21h13V9.5"/><path d="M10 21v-6h4v6"/></svg>
+                    <span>Home</span>
+                </a>
+                <a class="nav-link" href="about.html" title="About">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20.5c.7-4 3.6-6.2 7.5-6.2s6.8 2.2 7.5 6.2"/></svg>
+                    <span>About</span>
+                </a>
+                <a class="nav-link" href="projects.html" title="Projects">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg>
+                    <span>Projects</span>
+                </a>
+                <a class="nav-link is-active" href="experience.html" aria-current="page" title="Experience">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12.5" rx="2.5"/><path d="M8.5 7.5V6a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v1.5"/><path d="M3 12.2c3 1.3 6 2 9 2s6-.7 9-2"/></svg>
+                    <span>Experience</span>
+                </a>
+                <a class="nav-link" href="skills.html" title="Skills">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2.5 5.5 13h5.2L11 21.5 18.5 11h-5.2z"/></svg>
+                    <span>Skills</span>
+                </a>
+                <a class="nav-link" href="contact.html" title="Contact">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+                    <span>Contact</span>
+                </a>
+            </div>
+            <div class="nav-tools">
+                <a class="nav-tool" href="https://github.com/vincecapin" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8.5 8-4 4 4 4"/><path d="m15.5 8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>
+                </a>
+                <a class="nav-tool" href="mailto:fegurovince@gmail.com" aria-label="Email Vince" title="Email">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+                </a>
+                <button class="nav-tool theme-toggle" type="button" aria-label="Switch to light theme" title="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="page-header container reveal">
+            <p class="eyebrow">Career</p>
+            <h1 class="page-title">Experience</h1>
+        </section>
+
+        <section class="container reveal" aria-label="Work experience">
+            <div class="card exp-card">
+                <div class="company-block">
+                    <div class="company-head">
+                        <span class="company-logo" aria-hidden="true">SY</span>
+                        <div>
+                            <p class="company-name">Synacy</p>
+                            <p class="company-meta">Cebu City · 9 mos</p>
+                        </div>
+                    </div>
+                    <div class="role-list">
+                        <article class="role is-current">
+                            <div class="role-title-row">
+                                <h2 class="role-title">Associate Software Engineer</h2>
+                                <span class="role-type">Full-time</span>
+                            </div>
+                            <p class="role-dates">Sep 2025 – Mar 2026 <span class="sep">·</span> 7 mos <span class="sep">·</span> Cebu City</p>
+                            <p class="role-desc">Migrated the email-sender service from Java 11 to Java 21 and Spring Boot 2 to 3, eliminating deprecated APIs and improving performance and maintainability. Built and enhanced REST APIs, including invoice snapshot retrieval with hourly, daily and weekly timeframes and cost comparison. Implemented database schema enhancements to support new application features.</p>
+                            <p class="role-skills"><strong>Skills:</strong> Java · Spring Boot · REST APIs · Database design</p>
+                        </article>
+                        <article class="role">
+                            <div class="role-title-row">
+                                <h2 class="role-title">Software Engineer Trainee</h2>
+                                <span class="role-type">Graduate program</span>
+                            </div>
+                            <p class="role-dates">Jul 2025 – Aug 2025 <span class="sep">·</span> 2 mos <span class="sep">·</span> Cebu City</p>
+                            <p class="role-desc">Completed intensive training in Java, Spring Boot, Angular, and PostgreSQL as part of the Synacy Graduate Program. Applied clean code principles and collaborative workflows while building a Leave Management System across frontend, backend, and database components.</p>
+                            <p class="role-skills"><strong>Skills:</strong> Java · Spring Boot · Angular · PostgreSQL</p>
+                        </article>
+                    </div>
+                </div>
+                <div class="company-block">
+                    <div class="company-head">
+                        <span class="company-logo" aria-hidden="true">SK</span>
+                        <div>
+                            <p class="company-name">Sultan Kudarat State University</p>
+                            <p class="company-meta">Isulan, Philippines · 3 mos</p>
+                        </div>
+                    </div>
+                    <div class="role-list">
+                        <article class="role">
+                            <div class="role-title-row">
+                                <h2 class="role-title">Web Developer Intern</h2>
+                                <span class="role-type">Internship</span>
+                            </div>
+                            <p class="role-dates">Jun 2023 – Aug 2023 <span class="sep">·</span> 3 mos <span class="sep">·</span> Isulan, Philippines</p>
+                            <p class="role-desc">Maintained the CHED Region XII Portal using the CodeIgniter framework. Refactored existing modules and resolved defects to improve readability, maintainability, system stability, and user experience.</p>
+                            <p class="role-skills"><strong>Skills:</strong> CodeIgniter · Refactoring · Debugging</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container reveal" aria-labelledby="wins-title">
+            <p class="eyebrow">Highlights</p>
+            <h2 class="section-title" id="wins-title">Wins at a glance</h2>
+            <div class="wins-grid">
+                <div class="card win-card">
+                    <p class="win-value">Java 11 → 21</p>
+                    <p class="win-label">Email-sender service upgrade</p>
+                </div>
+                <div class="card win-card">
+                    <p class="win-value">Spring Boot 2 → 3</p>
+                    <p class="win-label">Framework migration with deprecated APIs removed</p>
+                </div>
+                <div class="card win-card">
+                    <p class="win-value">3 timeframes</p>
+                    <p class="win-label">Hourly, daily and weekly invoice snapshots</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container reveal" aria-labelledby="education-title">
+            <p class="eyebrow">Education</p>
+            <h2 class="section-title" id="education-title">Education</h2>
+            <div class="card edu-card">
+                <span class="company-logo" aria-hidden="true">SK</span>
+                <div>
+                    <p class="edu-school">Sultan Kudarat State University</p>
+                    <p class="edu-degree">B.S. Computer Engineering</p>
+                    <p class="edu-meta">Aug 2021 – Jun 2025 · Isulan, Philippines</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="footer-name" href="index.html">Vince Capin</a>
+                    <p>Software engineer from Norala, Philippines. Ready for new connections.</p>
+                    <p class="copyright">© 2026 Vince Capin · Norala, Philippines</p>
+                </div>
+                <nav class="footer-nav" aria-label="Footer">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="experience.html">Experience</a>
+                    <a href="skills.html">Skills</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+                <div class="footer-contact">
+                    <a href="mailto:fegurovince@gmail.com">fegurovince@gmail.com</a>
+                    <a href="https://github.com/vincecapin" target="_blank" rel="noopener noreferrer">github.com/vincecapin</a>
+                    <a href="assets/RESUME - Vince Capin.pdf" target="_blank" rel="noopener noreferrer">Résumé (PDF)</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

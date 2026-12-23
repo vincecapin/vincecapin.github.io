@@ -1,244 +1,290 @@
-    <!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vince Capin | Software Engineer</title>
+    <meta name="description" content="Vince Capin is a software engineer from Norala, Philippines, building robust backends, full-stack apps, and IoT systems.">
+    <meta name="theme-color" content="#0a0a0c">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&family=IBM+Plex+Sans:wght@300;400;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('vc-theme');
+                if (saved === 'light' || saved === 'dark') {
+                    document.documentElement.dataset.theme = saved;
+                }
+            } catch (e) {}
+            document.documentElement.classList.add('js');
+        })();
+    </script>
 </head>
-<body class="bg-main text-primary">
-    <div class="circuit-grid"></div>
-    
-    <nav class="nav-rail">
-        <div class="nav-content">
-            <div class="status-indicator">
-                <span class="dot pulse"></span>
-                <span class="status-text">SYSTEM ONLINE</span>
-            </div>
-            <ul class="nav-links">
-                <li><a href="#hero" class="nav-link active" data-label="BOOT">00_BOOT</a></li>
-                <li><a href="#experience" class="nav-link" data-label="LOGS">01_LOGS</a></li>
-                <li><a href="#projects" class="nav-link" data-label="BUILD">02_BUILD</a></li>
-                <li><a href="#skills" class="nav-link" data-label="CORE">03_CORE</a></li>
-                <li><a href="#achievements" class="nav-link" data-label="AWARD">04_AWARD</a></li>
-                <li><a href="#contact" class="nav-link" data-label="PUSH">05_PUSH</a></li>
-            </ul>
-        </div>
-    </nav>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <main class="content-wrapper">
-        <section id="hero" class="hero-section">
-            <div class="terminal-window">
-                <div class="terminal-header">
-                    <div class="dots">
-                        <span class="dot close"></span>
-                        <span class="dot minimize"></span>
-                        <span class="dot maximize"></span>
+    <header class="site-header">
+        <nav class="nav-pill" aria-label="Primary">
+            <div class="nav-links">
+                <a class="nav-link is-active" href="index.html" aria-current="page" title="Home">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10.5 9-7.5 9 7.5"/><path d="M5.5 9.5V21h13V9.5"/><path d="M10 21v-6h4v6"/></svg>
+                    <span>Home</span>
+                </a>
+                <a class="nav-link" href="about.html" title="About">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20.5c.7-4 3.6-6.2 7.5-6.2s6.8 2.2 7.5 6.2"/></svg>
+                    <span>About</span>
+                </a>
+                <a class="nav-link" href="projects.html" title="Projects">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg>
+                    <span>Projects</span>
+                </a>
+                <a class="nav-link" href="experience.html" title="Experience">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12.5" rx="2.5"/><path d="M8.5 7.5V6a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v1.5"/><path d="M3 12.2c3 1.3 6 2 9 2s6-.7 9-2"/></svg>
+                    <span>Experience</span>
+                </a>
+                <a class="nav-link" href="skills.html" title="Skills">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2.5 5.5 13h5.2L11 21.5 18.5 11h-5.2z"/></svg>
+                    <span>Skills</span>
+                </a>
+                <a class="nav-link" href="contact.html" title="Contact">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+                    <span>Contact</span>
+                </a>
+            </div>
+            <div class="nav-tools">
+                <a class="nav-tool" href="https://github.com/vincecapin" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8.5 8-4 4 4 4"/><path d="m15.5 8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>
+                </a>
+                <a class="nav-tool" href="mailto:fegurovince@gmail.com" aria-label="Email Vince" title="Email">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+                </a>
+                <button class="nav-tool theme-toggle" type="button" aria-label="Switch to light theme" title="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="hero container reveal">
+            <span class="status-pill"><span class="status-dot" aria-hidden="true"></span>Ready for new connections</span>
+            <h1 class="hero-name">Vince Capin</h1>
+            <p class="hero-role">Software Engineer</p>
+            <p class="hero-tagline">Backend services <span aria-hidden="true">·</span> Full-stack apps <span aria-hidden="true">·</span> IoT &amp; embedded</p>
+            <button class="search-trigger" type="button" id="search-open" aria-haspopup="dialog" aria-controls="search-dialog" aria-expanded="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+                <span>Search projects, skills, experience</span>
+                <kbd class="kbd">Ctrl K</kbd>
+            </button>
+        </section>
+
+        <section class="section container reveal" aria-labelledby="what-i-do">
+            <div class="section-head">
+                <p class="eyebrow">What I do</p>
+                <a class="text-link" href="projects.html">See the work
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12h15"/><path d="m13.5 6 6 6-6 6"/></svg>
+                </a>
+            </div>
+            <h2 class="sr-only" id="what-i-do">What I do</h2>
+            <div class="what-grid">
+                <article class="card feature-card">
+                    <span class="icon-tile">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4" width="17" height="7" rx="2"/><rect x="3.5" y="13" width="17" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>
+                    </span>
+                    <h3>Backend services</h3>
+                    <p>Java and Spring Boot services, REST APIs and the database design behind them.</p>
+                    <div class="proof">
+                        <span class="proof-label">Proof</span>
+                        <p>Migrated the email-sender service to Java 21 and Spring Boot 3.</p>
+                        <a class="text-link" href="experience.html">See the role
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12h15"/><path d="m13.5 6 6 6-6 6"/></svg>
+                        </a>
                     </div>
-                    <div class="terminal-title">bash — vince@capin — 80x24</div>
-                </div>
-                <div class="terminal-body" id="terminal-output">
-                    <!-- Typed content will appear here -->
+                </article>
+                <article class="card feature-card">
+                    <span class="icon-tile">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg>
+                    </span>
+                    <h3>Full-stack apps</h3>
+                    <p>Angular and Ionic front ends on Spring Boot and PostgreSQL, for web and mobile.</p>
+                    <div class="proof">
+                        <span class="proof-label">Proof</span>
+                        <p>Unified Digital Citizen Platform.</p>
+                        <a class="text-link" href="projects.html?project=citizen-platform">See the project
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12h15"/><path d="m13.5 6 6 6-6 6"/></svg>
+                        </a>
+                    </div>
+                </article>
+                <article class="card feature-card">
+                    <span class="icon-tile">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></svg>
+                    </span>
+                    <h3>IoT and embedded</h3>
+                    <p>ESP32 and Raspberry Pi hardware, with the Android and Python software that drives it.</p>
+                    <div class="proof">
+                        <span class="proof-label">Proof</span>
+                        <p>Solar-Powered Fish Feeder and DSP Trainer.</p>
+                        <a class="text-link" href="projects.html?project=fish-feeder">See the projects
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12h15"/><path d="m13.5 6 6 6-6 6"/></svg>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section toolbox container reveal">
+            <p class="eyebrow">Toolbox</p>
+            <h2 class="section-title">The stack I work with</h2>
+            <div class="marquee" aria-label="Technologies I work with">
+                <div class="marquee-track">
+                    <div class="marquee-group">
+                        <span class="chip">Java</span>
+                        <span class="chip">TypeScript</span>
+                        <span class="chip">Python</span>
+                        <span class="chip">C++</span>
+                        <span class="chip">Arduino</span>
+                        <span class="chip">Spring Boot</span>
+                        <span class="chip">Angular</span>
+                        <span class="chip">Ionic</span>
+                        <span class="chip">Node.js</span>
+                        <span class="chip">Spock</span>
+                        <span class="chip">CodeIgniter</span>
+                        <span class="chip">Docker</span>
+                        <span class="chip">Linux</span>
+                        <span class="chip">Git</span>
+                        <span class="chip">GitHub</span>
+                        <span class="chip">Firebase</span>
+                        <span class="chip">PostgreSQL</span>
+                        <span class="chip">MySQL</span>
+                    </div>
+                    <div class="marquee-group" aria-hidden="true">
+                        <span class="chip">Java</span>
+                        <span class="chip">TypeScript</span>
+                        <span class="chip">Python</span>
+                        <span class="chip">C++</span>
+                        <span class="chip">Arduino</span>
+                        <span class="chip">Spring Boot</span>
+                        <span class="chip">Angular</span>
+                        <span class="chip">Ionic</span>
+                        <span class="chip">Node.js</span>
+                        <span class="chip">Spock</span>
+                        <span class="chip">CodeIgniter</span>
+                        <span class="chip">Docker</span>
+                        <span class="chip">Linux</span>
+                        <span class="chip">Git</span>
+                        <span class="chip">GitHub</span>
+                        <span class="chip">Firebase</span>
+                        <span class="chip">PostgreSQL</span>
+                        <span class="chip">MySQL</span>
+                    </div>
                 </div>
             </div>
-            <div class="hero-reveal hidden">
-                <h1 class="display-name">VINCE CAPIN</h1>
-                <p class="role-title">SOFTWARE ENGINEER</p>
-                <p class="summary-text">Building robust full-stack systems with a focus on clean code and system efficiency.</p>
-                <div class="hero-actions">
-                    <a href="assets/RESUME - Vince Capin.pdf" target="_blank" rel="noopener noreferrer" class="action-btn" title="Vince Capin - Software Engineer Resume">
-                        <span class="btn-text">VIEW_RESUME.PDF</span>
-                        <span class="btn-icon">_</span>
+        </section>
+
+        <section class="section container split-cards reveal">
+            <article class="card info-card">
+                <p class="eyebrow">Latest role</p>
+                <h2>Associate Software Engineer</h2>
+                <p class="meta">Synacy, Cebu City · Sep 2025 – Mar 2026</p>
+                <p class="info-copy">Migrated the email-sender service to Java 21 and Spring Boot 3, and built invoice snapshot REST APIs with hourly, daily and weekly views.</p>
+                <a class="text-link" href="experience.html">Full experience
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12h15"/><path d="m13.5 6 6 6-6 6"/></svg>
+                </a>
+            </article>
+            <article class="card info-card">
+                <p class="eyebrow">Awards</p>
+                <div class="award-list">
+                    <div class="award-row">
+                        <span class="award-rank is-first">1st</span>
+                        <div>
+                            <p class="award-title">8th ICpEP Regional Programming (Java)</p>
+                            <p class="award-date">Feb 2024</p>
+                        </div>
+                    </div>
+                    <div class="award-row">
+                        <span class="award-rank">2nd</span>
+                        <div>
+                            <p class="award-title">FestBot Sumobot Category</p>
+                            <p class="award-date">Dec 2024</p>
+                        </div>
+                    </div>
+                    <div class="award-row">
+                        <span class="award-rank">3rd</span>
+                        <div>
+                            <p class="award-title">9th ICpEP Regional Programming (Java)</p>
+                            <p class="award-date">Feb 2025</p>
+                        </div>
+                    </div>
+                </div>
+                <a class="text-link" href="skills.html">Skills and awards
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12h15"/><path d="m13.5 6 6 6-6 6"/></svg>
+                </a>
+            </article>
+        </section>
+
+        <section class="container">
+            <div class="cta reveal">
+                <h2>Let’s build something.</h2>
+                <p>Open to new connections and opportunities.</p>
+                <div class="btn-row">
+                    <a class="btn btn-primary" href="mailto:fegurovince@gmail.com">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+                        Email me
+                    </a>
+                    <a class="btn btn-ghost" href="assets/RESUME - Vince Capin.pdf" target="_blank" rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>
+                        Download résumé
                     </a>
                 </div>
             </div>
         </section>
-
-        <section id="experience" class="section">
-            <div class="section-label">01_SYSTEM_LOGS</div>
-            <h2 class="section-title">Experience</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="item-header">
-                            <span class="timestamp">SEPTEMBER 2025 - MARCH 2026</span>
-                            <h3 class="item-title">Associate Software Engineer</h3>
-                            <span class="location">Synacy, Cebu City</span>
-                        </div>
-                        <ul class="item-details">
-                            <li>Migrated email-sender service (Java 11 to 21, Spring Boot 2 to 3), eliminating deprecated APIs and improving performance and maintainability</li>
-                            <li>Implemented and enhanced REST APIs, including invoice snapshot retrieval with hourly/daily/weekly timeframes and cost comparison</li>
-                            <li>Implemented database schema enhancements to support new application features</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="item-header">
-                            <span class="timestamp">JULY 2025 - AUGUST 2025</span>
-                            <h3 class="item-title">Software Engineer Trainee</h3>
-                            <span class="location">Synacy, Cebu City</span>
-                        </div>
-                        <ul class="item-details">
-                            <li>Completed intensive training in Java, Spring Boot, Angular, and PostgreSQL as part of the Synacy Graduate Program</li>
-                            <li>Applied clean code principles, software engineering best practices, and collaborative development workflows</li>
-                            <li>Developed a Leave Management System across frontend, backend, and database components</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="item-header">
-                            <span class="timestamp">JUNE 2023 - AUGUST 2023</span>
-                            <h3 class="item-title">Web Developer Intern</h3>
-                            <span class="location">Sultan Kudarat State University</span>
-                        </div>
-                        <ul class="item-details">
-                            <li>Maintained the CHED Region XII Portal using the CodeIgniter framework</li>
-                            <li>Refactored existing modules and resolved defects to improve readability, maintainability, and system stability</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects" class="section">
-            <div class="section-label">02_BUILD_HISTORY</div>
-            <h2 class="section-title">Major Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3 class="project-title">Unified Digital Citizen Platform</h3>
-                        <div class="project-tags">
-                            <span>ANGULAR</span><span>IONIC</span><span>SPRING BOOT</span><span>POSTGRESQL</span>
-                        </div>
-                    </div>
-                    <p class="project-desc">Unified Digital Citizen Platform is a full-stack application developed using Angular, Ionic, Spring Boot, and PostgreSQL.
-                        The platform aims to streamline access to digital citizen services by providing a unified, cross-platform experience across mobile and web devices. It features secure RESTful APIs, scalable backend architecture, and efficient data management to support various public service functionalities.
-                    </p>
-                </div>
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3 class="project-title">Solar-Powered Automatic Fish Feeder</h3>
-                        <div class="project-tags">
-                            <span>ESP32</span><span>ANDROID</span><span>FIREBASE</span><span>IOT</span>
-                        </div>
-                    </div>
-                    <p class="project-desc">IoT-based feeder using ESP32 and ultrasonic sensors, with an Android app and Firebase Realtime Database for scheduling, real-time sync, and notifications.
-                        The app lets users sign in, watch the live feed hopper level, schedule feedings, review feeding history, and receive push notifications about feeder events (such as a low feed level).
-                        The app communicates with the feeder hardware through Firebase Realtime Database and delivers alerts using Firebase Cloud Messaging (FCM).
-                    </p>
-                </div>
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3 class="project-title">Digital Signal Processing Trainer</h3>
-                        <div class="project-tags">
-                            <span>RASPBERRY PI</span><span>PYTHON</span><span>PYQT5</span><span>NUMPY</span>
-                        </div>
-                    </div>
-                    <p class="project-desc">DSP Student Trainer is an embedded educational platform developed using Raspberry Pi 4, Python, PyQt5, NumPy, and Matplotlib.
-                        The system provides an interactive, touch-optimized environment for learning Digital Signal Processing concepts, including Sampling & Aliasing, DFT/FFT, FIR/IIR Filter Design, Window Functions, and Multimedia Signal Processing through real-time visualizations and audio demonstrations.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <section id="skills" class="section">
-            <div class="section-label">03_CORE_MODULES</div>
-            <h2 class="section-title">Technical Arsenal</h2>
-            <div class="skills-container">
-                <div class="skill-category">
-                    <h4 class="category-label">LANGUAGES</h4>
-                    <div class="skill-chips">
-                        <span class="skill-chip">Java</span>
-                        <span class="skill-chip">Typescript</span>
-                        <span class="skill-chip">Python</span>
-                        <span class="skill-chip">C++</span>
-                        <span class="skill-chip">Arduino</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h4 class="category-label">FRAMEWORKS & TOOLS</h4>
-                    <div class="skill-chips">
-                        <span class="skill-chip">Spring Boot</span>
-                        <span class="skill-chip">Angular</span>
-                        <span class="skill-chip">Ionic</span>
-                        <span class="skill-chip">Node.js</span>
-                        <span class="skill-chip">Spock</span>
-                        <span class="skill-chip">CodeIgniter</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h4 class="category-label">PLATFORMS & DATABASES</h4>
-                    <div class="skill-chips">
-                        <span class="skill-chip">Docker</span>
-                        <span class="skill-chip">Linux</span>
-                        <span class="skill-chip">Git</span>
-                        <span class="skill-chip">GitHub</span>
-                        <span class="skill-chip">Firebase</span>
-                        <span class="skill-chip">PostgreSQL</span>
-                        <span class="skill-chip">MySQL</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="achievements" class="section">
-            <div class="section-label">04_VERIFIED_OUTCOMES</div>
-            <h2 class="section-title">Awards & Recognitions</h2>
-            <div class="badge-grid">
-                <div class="badge-item">
-                    <div class="badge-content">
-                        <h4 class="badge-title">9th ICpEP Regional Programming (Java)</h4>
-                        <p class="badge-desc">3rd Placer (February 2025)</p>
-                    </div>
-                </div>
-                <div class="badge-item">
-                    <div class="badge-content">
-                        <h4 class="badge-title">8th ICpEP Regional Programming (Java)</h4>
-                        <p class="badge-desc">1st Placer (February 2024)</p>
-                    </div>
-                </div>
-                <div class="badge-item">
-                    <div class="badge-content">
-                        <h4 class="badge-title">FestBot Sumobot Category</h4>
-                        <p class="badge-desc">2nd Placer (December 2024)</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="section">
-            <div class="section-label">05_REMOTE_PUSH</div>
-            <h2 class="section-title">System Contact</h2>
-            <div class="config-panel">
-                <div class="config-row">
-                    <span class="config-key">EMAIL</span>
-                    <span class="config-value" id="email-val">fegurovince@gmail.com</span>
-                    <button class="copy-btn" onclick="copyToClipboard('fegurovince@gmail.com', this)">COPY</button>
-                </div>
-                <div class="config-row">
-                    <span class="config-key">LOCATION</span>
-                    <span class="config-value">Norala, Philippines</span>
-                </div>
-                <div class="config-row">
-                    <span class="config-key">GITHUB</span>
-                    <span class="config-value">github.com/vincecapin</span>
-                </div>
-            </div>
-        </section>
-
-        <footer class="site-footer">
-            <div class="footer-line"></div>
-            <p class="footer-text">© 2026 VINCE_CAPIN</p>
-        </footer>
     </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="footer-name" href="index.html">Vince Capin</a>
+                    <p>Software engineer from Norala, Philippines. Ready for new connections.</p>
+                    <p class="copyright">© 2026 Vince Capin · Norala, Philippines</p>
+                </div>
+                <nav class="footer-nav" aria-label="Footer">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="experience.html">Experience</a>
+                    <a href="skills.html">Skills</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+                <div class="footer-contact">
+                    <a href="mailto:fegurovince@gmail.com">fegurovince@gmail.com</a>
+                    <a href="https://github.com/vincecapin" target="_blank" rel="noopener noreferrer">github.com/vincecapin</a>
+                    <a href="assets/RESUME - Vince Capin.pdf" target="_blank" rel="noopener noreferrer">Résumé (PDF)</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <dialog class="search-dialog" id="search-dialog" aria-label="Search portfolio">
+        <div class="search-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <input id="search-input" type="search" placeholder="Search projects, skills, experience" autocomplete="off" spellcheck="false" aria-label="Search projects, skills, and experience">
+            <button class="search-close" type="button" id="search-close" aria-label="Close search">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+            </button>
+        </div>
+        <div class="search-results" id="search-results"></div>
+        <p class="sr-only" id="search-status" role="status" aria-live="polite"></p>
+        <div class="search-foot">
+            <span><kbd>↑</kbd><kbd>↓</kbd> to navigate</span>
+            <span><kbd>↵</kbd> to open</span>
+            <span><kbd>esc</kbd> to close</span>
+        </div>
+    </dialog>
 
     <script src="script.js"></script>
 </body>

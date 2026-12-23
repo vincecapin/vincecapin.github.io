@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Vince Capin</title>
+    <meta name="description" content="About Vince Capin — a software engineer from Norala, Philippines, focused on backend services, full-stack apps, and IoT.">
+    <meta name="theme-color" content="#0a0a0c">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('vc-theme');
+                if (saved === 'light' || saved === 'dark') {
+                    document.documentElement.dataset.theme = saved;
+                }
+            } catch (e) {}
+            document.documentElement.classList.add('js');
+        })();
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <nav class="nav-pill" aria-label="Primary">
+            <div class="nav-links">
+                <a class="nav-link" href="index.html" title="Home">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10.5 9-7.5 9 7.5"/><path d="M5.5 9.5V21h13V9.5"/><path d="M10 21v-6h4v6"/></svg>
+                    <span>Home</span>
+                </a>
+                <a class="nav-link is-active" href="about.html" aria-current="page" title="About">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20.5c.7-4 3.6-6.2 7.5-6.2s6.8 2.2 7.5 6.2"/></svg>
+                    <span>About</span>
+                </a>
+                <a class="nav-link" href="projects.html" title="Projects">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg>
+                    <span>Projects</span>
+                </a>
+                <a class="nav-link" href="experience.html" title="Experience">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12.5" rx="2.5"/><path d="M8.5 7.5V6a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v1.5"/><path d="M3 12.2c3 1.3 6 2 9 2s6-.7 9-2"/></svg>
+                    <span>Experience</span>
+                </a>
+                <a class="nav-link" href="skills.html" title="Skills">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2.5 5.5 13h5.2L11 21.5 18.5 11h-5.2z"/></svg>
+                    <span>Skills</span>
+                </a>
+                <a class="nav-link" href="contact.html" title="Contact">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+                    <span>Contact</span>
+                </a>
+            </div>
+            <div class="nav-tools">
+                <a class="nav-tool" href="https://github.com/vincecapin" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8.5 8-4 4 4 4"/><path d="m15.5 8 4 4-4 4"/><path d="m13.5 5-3 14"/></svg>
+                </a>
+                <a class="nav-tool" href="mailto:fegurovince@gmail.com" aria-label="Email Vince" title="Email">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+                </a>
+                <button class="nav-tool theme-toggle" type="button" aria-label="Switch to light theme" title="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="container about-grid">
+            <figure class="portrait-wrap reveal">
+                <div class="portrait">
+                    <span class="portrait-label top">Software engineer</span>
+                    <span class="portrait-mark" aria-hidden="true">VC</span>
+                    <span class="portrait-label bottom">Norala · PH</span>
+                </div>
+                <figcaption class="portrait-caption">Hello there.</figcaption>
+            </figure>
+
+            <div class="about-copy reveal">
+                <p class="eyebrow">About</p>
+                <h1 class="about-title">Building software that holds up.</h1>
+                <p class="about-lead">Hi, I’m Vince, a software engineer from Norala, Philippines. I build <span class="u">robust back ends</span> and the <strong>hardware</strong> that talks to them.</p>
+                <div class="about-body">
+                    <p>At Synacy I worked with Java and Spring Boot, from framework migrations to REST APIs and database design.</p>
+                    <p>On the side I build things you can touch: an ESP32 fish feeder with an Android app, and a Raspberry Pi signal processing trainer.</p>
+                </div>
+                <p class="how-label">How I work</p>
+                <div class="how-chips">
+                    <span class="chip">Clean code</span>
+                    <span class="chip">Engineering best practices</span>
+                    <span class="chip">Collaboration</span>
+                </div>
+                <div class="about-actions">
+                    <a class="btn btn-primary" href="assets/RESUME - Vince Capin.pdf" target="_blank" rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>
+                        Download résumé
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="container reveal" aria-label="Quick facts">
+            <div class="stats">
+                <div class="card stat">
+                    <p class="stat-value">3</p>
+                    <p class="stat-label">Roles in industry and university</p>
+                </div>
+                <div class="card stat">
+                    <p class="stat-value">3</p>
+                    <p class="stat-label">Podium finishes</p>
+                </div>
+                <div class="card stat">
+                    <p class="stat-value">Java 21</p>
+                    <p class="stat-label">Spring Boot 3 migration</p>
+                </div>
+                <div class="card stat">
+                    <p class="stat-value">Norala</p>
+                    <p class="stat-label">Philippines</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container reveal" aria-labelledby="path-title">
+            <p class="eyebrow">Timeline</p>
+            <h2 class="section-title" id="path-title">My path</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <p class="timeline-date">Jun – Aug 2023</p>
+                    <div>
+                        <p class="timeline-title">Web Developer Intern</p>
+                        <p class="timeline-sub">Sultan Kudarat State University · CHED Region XII portal</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <p class="timeline-date">Feb 2024</p>
+                    <div>
+                        <p class="timeline-title">1st place · 8th ICpEP Regional Programming</p>
+                        <p class="timeline-sub">Java</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <p class="timeline-date">Dec 2024</p>
+                    <div>
+                        <p class="timeline-title">2nd place · FestBot Sumobot Category</p>
+                        <p class="timeline-sub">Robotics</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <p class="timeline-date">Feb 2025</p>
+                    <div>
+                        <p class="timeline-title">3rd place · 9th ICpEP Regional Programming</p>
+                        <p class="timeline-sub">Java</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <p class="timeline-date">Jul – Aug 2025</p>
+                    <div>
+                        <p class="timeline-title">Software Engineer Trainee</p>
+                        <p class="timeline-sub">Synacy Graduate Program, Cebu City</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <p class="timeline-date">Sep 2025 – Mar 2026</p>
+                    <div>
+                        <p class="timeline-title">Associate Software Engineer</p>
+                        <p class="timeline-sub">Synacy, Cebu City</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container reveal" aria-labelledby="principles-title">
+            <p class="eyebrow">Principles</p>
+            <h2 class="section-title" id="principles-title">How I work</h2>
+            <div class="principle-grid">
+                <article class="card principle-card">
+                    <h3>Clean code</h3>
+                    <p>Refactored existing modules at Sultan Kudarat State University for readability and maintainability.</p>
+                </article>
+                <article class="card principle-card">
+                    <h3>Engineering best practices</h3>
+                    <p>Removed deprecated APIs while moving the email-sender service to Java 21 and Spring Boot 3.</p>
+                </article>
+                <article class="card principle-card">
+                    <h3>Collaboration</h3>
+                    <p>Trained in collaborative development workflows through the Synacy Graduate Program.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section container beyond-grid reveal" aria-labelledby="beyond-title">
+            <div class="hardware-visual" aria-hidden="true">
+                <svg viewBox="0 0 520 340">
+                    <g class="trace">
+                        <path d="M28 84h92v50h32"/>
+                        <path d="M28 256h76v-56h48"/>
+                        <path d="M492 78h-88v56h-34"/>
+                        <path d="M492 262h-80v-58h-42"/>
+                        <path d="M260 28v58"/>
+                        <path d="M260 312v-56"/>
+                    </g>
+                    <g class="node">
+                        <circle cx="28" cy="84" r="3"/>
+                        <circle cx="28" cy="256" r="3"/>
+                        <circle cx="492" cy="78" r="3"/>
+                        <circle cx="492" cy="262" r="3"/>
+                        <circle cx="260" cy="28" r="3"/>
+                        <circle cx="260" cy="312" r="3"/>
+                    </g>
+                    <rect class="chip-body" x="172" y="118" width="176" height="104" rx="18"/>
+                    <rect class="chip-detail" x="194" y="142" width="132" height="56" rx="8"/>
+                    <g class="chip-detail">
+                        <path d="M196 118v-14M220 118v-14M244 118v-14M268 118v-14M292 118v-14M316 118v-14M340 118v-14"/>
+                        <path d="M196 222v14M220 222v14M244 222v14M268 222v14M292 222v14M316 222v14M340 222v14"/>
+                        <path d="M172 146h-14M172 172h-14M172 198h-14M348 146h14M348 172h14M348 198h14"/>
+                    </g>
+                    <text class="hw-text" x="260" y="166" text-anchor="middle">ESP32</text>
+                    <text class="hw-text" x="260" y="182" text-anchor="middle" opacity="0.65">sensor node</text>
+                    <text class="hw-text" x="48" y="70">Solar</text>
+                    <text class="hw-text" x="420" y="66">Sensors</text>
+                    <text class="hw-text" x="52" y="290">Feeder</text>
+                    <text class="hw-text" x="410" y="294">DSP</text>
+                </svg>
+                <span class="hardware-tag">Software meets hardware</span>
+            </div>
+            <div class="beyond-copy">
+                <p class="eyebrow">Beyond the screen</p>
+                <h2 id="beyond-title">I build things you can touch.</h2>
+                <p>I placed 2nd in the FestBot Sumobot category, and I built an ESP32 solar-powered fish feeder and a Raspberry Pi signal processing trainer.</p>
+                <a class="btn btn-primary" href="projects.html">See the hardware projects
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12h15"/><path d="m13.5 6 6 6-6 6"/></svg>
+                </a>
+            </div>
+        </section>
+
+        <section class="section container reveal" aria-labelledby="background-title">
+            <p class="eyebrow">Background</p>
+            <h2 class="section-title" id="background-title">Education &amp; interests</h2>
+            <div class="education-grid">
+                <article class="card info-card">
+                    <span class="icon-tile">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.5 9 9.5-5 9.5 5-9.5 5-9.5-5Z"/><path d="M6.5 11.5V16c0 1.2 2.5 2.5 5.5 2.5s5.5-1.3 5.5-2.5v-4.5"/><path d="M21.5 9v5"/></svg>
+                    </span>
+                    <p class="eyebrow">Education</p>
+                    <p class="edu-school">Sultan Kudarat State University</p>
+                    <p class="edu-degree">B.S. Computer Engineering</p>
+                    <p class="edu-meta">Aug 2021 – Jun 2025 · Isulan, Philippines</p>
+                </article>
+                <article class="card info-card">
+                    <span class="icon-tile">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/></svg>
+                    </span>
+                    <p class="eyebrow">Interests</p>
+                    <p class="edu-school">Signals, robots &amp; tools</p>
+                    <p class="edu-degree">Signal processing, robotics, and the space where software meets hardware.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="footer-name" href="index.html">Vince Capin</a>
+                    <p>Software engineer from Norala, Philippines. Ready for new connections.</p>
+                    <p class="copyright">© 2026 Vince Capin · Norala, Philippines</p>
+                </div>
+                <nav class="footer-nav" aria-label="Footer">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="experience.html">Experience</a>
+                    <a href="skills.html">Skills</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+                <div class="footer-contact">
+                    <a href="mailto:fegurovince@gmail.com">fegurovince@gmail.com</a>
+                    <a href="https://github.com/vincecapin" target="_blank" rel="noopener noreferrer">github.com/vincecapin</a>
+                    <a href="assets/RESUME - Vince Capin.pdf" target="_blank" rel="noopener noreferrer">Résumé (PDF)</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
